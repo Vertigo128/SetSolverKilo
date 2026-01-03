@@ -1,0 +1,14 @@
+best_val_acc: 0.9345794392523363
+class_names:
+- '1'
+- '2'
+- '3'
+model: mobilenet_v3_small
+num_classes: 3
+training_params:
+  batch_size: 16
+  data_dir: C:\Ran\SetSolver\Ver2_Yolo\Classifier_Tool\DataSet
+  learning_rate: 0.001
+  model: mobilenet_v3_small
+  num_epochs: 25
+  output_dir: classifier_output

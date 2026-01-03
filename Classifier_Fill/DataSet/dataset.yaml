@@ -1,0 +1,8 @@
+names:
+  0: Full
+  1: Empty
+  2: Dashed
+path: C:/Ran/SetSolver/Ver2_Yolo/Classifier_Fill/DataSet
+test: ''
+train: train
+val: val

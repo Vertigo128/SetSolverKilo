@@ -1,0 +1,8 @@
+names:
+  0: 1_element
+  1: 2_elements
+  2: 3_elements
+path: C:/Ran/SetSolver/Ver2_Yolo/Classifier_Color/DataSet
+test: ''
+train: train
+val: val
